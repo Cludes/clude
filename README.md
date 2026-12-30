@@ -2,8 +2,6 @@
 
 Developer workspace CLI - audit env vars across every language, health-check every git repo in a directory, and review your git activity across all your projects at once.
 
-[![PyPI](https://img.shields.io/pypi/v/clude.svg)](https://pypi.org/project/clude/)
-[![Python](https://img.shields.io/pypi/pyversions/clude.svg)](https://pypi.org/project/clude/)
 [![Licence: all rights reserved](https://img.shields.io/badge/licence-all%20rights%20reserved-red.svg)](./LICENSE)
 
 Try it in your browser, no install needed: **[clude-cli.pages.dev](https://clude-cli.pages.dev)**
@@ -11,10 +9,10 @@ Try it in your browser, no install needed: **[clude-cli.pages.dev](https://clude
 ## Install
 
 ```bash
-pip install clude
+pip install git+https://github.com/Cludes/clude.git
 
 # optional: isolated install that's always on PATH
-pipx install clude
+pipx install git+https://github.com/Cludes/clude.git
 ```
 
 Requires Python 3.10+. Works on Windows, macOS, and Linux.
