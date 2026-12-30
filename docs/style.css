@@ -153,6 +153,7 @@ code {
   padding: 0.6rem 1.1rem;
   border-radius: var(--radius);
   user-select: all;
+  overflow-wrap: anywhere;
 }
 .copy-btn {
   background: var(--accent);
