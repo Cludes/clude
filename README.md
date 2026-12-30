@@ -4,7 +4,7 @@ Developer workspace CLI - audit env vars across every language, health-check eve
 
 [![PyPI](https://img.shields.io/pypi/v/clude.svg)](https://pypi.org/project/clude/)
 [![Python](https://img.shields.io/pypi/pyversions/clude.svg)](https://pypi.org/project/clude/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![Licence: all rights reserved](https://img.shields.io/badge/licence-all%20rights%20reserved-red.svg)](./LICENSE)
 
 Try it in your browser, no install needed: **[clude-cli.pages.dev](https://clude-cli.pages.dev)**
 
@@ -67,6 +67,6 @@ pip install -e .
 python -m clude --help
 ```
 
-## License
+## Licence
 
-MIT
+Copyright (c) 2026 Cludes. All rights reserved. This project is not open source: you may read the code and run it privately for yourself, but you may not copy, re-host, rebrand or reuse any part of it without written permission. Third-party material stays under its owners' terms. See [LICENSE](LICENSE) for the full terms.
